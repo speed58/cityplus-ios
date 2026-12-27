@@ -1,0 +1,5 @@
+build/
+*.xcodeproj/
+Payload/
+/CityPlus.ipa
+.DS_Store

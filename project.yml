@@ -1,0 +1,61 @@
+name: CityPlus
+options:
+  bundleIdPrefix: com.cityplus
+  deploymentTarget:
+    iOS: "14.0"
+  createIntermediateGroups: true
+targets:
+  CityPlus:
+    type: application
+    platform: iOS
+    sources:
+      - CityPlus
+    info:
+      path: CityPlus/Info.plist
+      properties:
+        CFBundleDisplayName: CityPlus
+        CFBundleName: CityPlus
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CPServerURL: http://citypanel.giize.com:3058/player
+        LSRequiresIPhoneOS: true
+        ITSAppUsesNonExemptEncryption: false
+        UILaunchScreen:
+          UIColorName: LaunchBg
+        UIStatusBarStyle: UIStatusBarStyleLightContent
+        UIViewControllerBasedStatusBarAppearance: true
+        UIRequiresFullScreen: false
+        UIBackgroundModes:
+          - audio
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+          NSAllowsArbitraryLoadsInWebContent: true
+          NSAllowsArbitraryLoadsForMedia: true
+        NSCameraUsageDescription: Liste dosyası seçerken kamera seçeneği için gereklidir.
+        NSPhotoLibraryUsageDescription: Liste dosyası seçerken fotoğraf arşivi seçeneği için gereklidir.
+        NSMicrophoneUsageDescription: Video seçeneği için gereklidir.
+        NSLocalNetworkUsageDescription: Yerel ağdaki yayınları açmak için gereklidir.
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.cityplus.player
+        PRODUCT_NAME: CityPlus
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SWIFT_VERSION: "5.0"
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        GENERATE_INFOPLIST_FILE: NO
+        ENABLE_BITCODE: NO
+        CODE_SIGNING_ALLOWED: NO
+        CODE_SIGNING_REQUIRED: NO
+        CODE_SIGN_IDENTITY: ""
+        DEVELOPMENT_TEAM: ""
